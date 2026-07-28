@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Performance Diagnosis</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+
+<header class="navbar">
+
+    <div class="container nav-container">
+
+        <a href="index.html" class="logo">
+            SpeedAudit
+        </a>
+
+        <button class="menu-toggle" id="menuToggle">
+            ☰
+        </button>
+
+        <nav id="navMenu">
+
+            <a href="index.html">Overview</a>
+            <a href="diagnosis.html">Diagnosis</a>
+            <a href="fixes.html">Fixes</a>
+            <a href="demo.html">Demo</a>
+            <a href="summary.html">Summary</a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+<main>
+
+<section class="page-header">
+
+    <div class="container">
+
+        <span class="badge">
+            PART A
+        </span>
+
+        <h1>
+            Performance Diagnosis
+        </h1>
+
+        <p>
+            Evidence-based analysis of the selected
+            public website.
+        </p>
+
+    </div>
+
+</section>
+
+
+<section class="section">
+
+    <div class="container">
+
+        <h2>Test Configuration</h2>
+
+        <div class="info-box">
+
+            <p>
+                <strong>Target Website:</strong>
+                Replace with your selected website
+            </p>
+
+            <p>
+                <strong>Device:</strong>
+                Mobile
+            </p>
+
+            <p>
+                <strong>Browser:</strong>
+                Google Chrome
+            </p>
+
+            <p>
+                <strong>Tools:</strong>
+                PageSpeed Insights, Lighthouse and DevTools
+            </p>
+
+            <p>
+                <strong>Network:</strong>
+                Mobile throttling
+            </p>
+
+        </div>
+
+
+        <h2 class="mt">
+            Lab Results
+        </h2>
+
+
+        <div class="table-wrapper">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Metric</th>
+                        <th>Measured Value</th>
+                        <th>Target</th>
+                        <th>Status</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Performance</td>
+                        <td>42</td>
+                        <td>90+</td>
+                        <td>
+                            <span class="status bad">
+                                Poor
+                            </span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>LCP</td>
+                        <td>5.1 s</td>
+                        <td>≤ 2.5 s</td>
+                        <td>
+                            <span class="status bad">
+                                Poor
+                            </span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>TBT</td>
+                        <td>920 ms</td>
+                        <td>≤ 200 ms</td>
+                        <td>
+                            <span class="status bad">
+                                Poor
+                            </span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>CLS</td>
+                        <td>0.31</td>
+                        <td>≤ 0.1</td>
+                        <td>
+                            <span class="status bad">
+                                Poor
+                            </span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Speed Index</td>
+                        <td>6.8 s</td>
+                        <td>Low</td>
+                        <td>
+                            <span class="status warning">
+                                Needs Work
+                            </span>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+
+        <div class="warning-box">
+
+            <strong>Important:</strong>
+
+            <p>
+                The values above are example values for the
+                project template. Replace them with the actual
+                values from your PageSpeed Insights/Lighthouse
+                test before submission.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="section light">
+
+    <div class="container">
+
+        <h2>Root Cause Analysis</h2>
+
+
+        <div class="cause">
+
+            <h3>01 — Large Hero Image</h3>
+
+            <p>
+                The main hero image is larger than necessary
+                for mobile devices. This increases download
+                time and delays the largest visible element.
+            </p>
+
+            <strong>
+                Related metric: LCP
+            </strong>
+
+        </div>
+
+
+        <div class="cause">
+
+            <h3>02 — Excessive JavaScript</h3>
+
+            <p>
+                JavaScript execution blocks the main thread
+                and delays user interaction.
+            </p>
+
+            <strong>
+                Related metric: TBT / INP
+            </strong>
+
+        </div>
+
+
+        <div class="cause">
+
+            <h3>03 — Images Without Reserved Space</h3>
+
+            <p>
+                Images without fixed dimensions can cause
+                content to move after the page begins rendering.
+            </p>
+
+            <strong>
+                Related metric: CLS
+            </strong>
+
+        </div>
+
+
+        <div class="cause">
+
+            <h3>04 — Third-Party Resources</h3>
+
+            <p>
+                Analytics, advertising, social widgets and
+                other third-party resources can add network
+                requests and JavaScript execution.
+            </p>
+
+            <strong>
+                Related metric: TBT / Loading
+            </strong>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<footer>
+
+    <div class="container">
+
+        <p>
+            Performance Diagnosis
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

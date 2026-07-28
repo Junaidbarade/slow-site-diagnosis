@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Before and after performance optimization demo">
+
+    <title>Optimization Demo</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+
+<header class="navbar">
+
+    <div class="container nav-container">
+
+        <a href="index.html" class="logo">
+            SpeedAudit
+        </a>
+
+        <button class="menu-toggle" id="menuToggle">
+            ☰
+        </button>
+
+        <nav id="navMenu">
+
+            <a href="index.html">Overview</a>
+            <a href="diagnosis.html">Diagnosis</a>
+            <a href="fixes.html">Fixes</a>
+            <a href="demo.html">Demo</a>
+            <a href="summary.html">Summary</a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+<main>
+
+<section class="page-header">
+
+    <div class="container">
+
+        <span class="badge">
+            PART C
+        </span>
+
+        <h1>
+            Rebuilt Hero Section
+        </h1>
+
+        <p>
+            A lightweight standalone implementation showing
+            the recommended performance approach.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- BEFORE -->
+
+<section class="demo-section">
+
+    <div class="container">
+
+        <div class="demo-label before-label">
+            BEFORE
+        </div>
+
+        <div class="demo-hero before-demo">
+
+            <div class="demo-content">
+
+                <span>
+                    DIGITAL EXPERIENCE
+                </span>
+
+                <h2>
+                    Grow your business faster
+                </h2>
+
+                <p>
+                    This represents the original heavy
+                    hero implementation.
+                </p>
+
+                <button class="btn primary">
+                    Get Started
+                </button>
+
+            </div>
+
+            <div class="demo-image fake-heavy">
+
+                <div class="image-placeholder">
+                    HEAVY IMAGE
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- AFTER -->
+
+<section class="demo-section light">
+
+    <div class="container">
+
+        <div class="demo-label after-label">
+            AFTER
+        </div>
+
+        <div class="demo-hero after-demo">
+
+            <div class="demo-content">
+
+                <span>
+                    DIGITAL EXPERIENCE
+                </span>
+
+                <h2>
+                    Grow your business faster
+                </h2>
+
+                <p>
+                    A simplified, responsive hero section
+                    designed for faster mobile rendering.
+                </p>
+
+                <a href="#" class="btn primary">
+                    Get Started
+                </a>
+
+            </div>
+
+            <div class="optimized-visual">
+
+                <div class="visual-card">
+
+                    <div class="visual-top"></div>
+
+                    <div class="visual-line"></div>
+
+                    <div class="visual-line short"></div>
+
+                    <div class="visual-stats">
+
+                        <span></span>
+                        <span></span>
+                        <span></span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- METRICS -->
+
+<section class="section">
+
+    <div class="container">
+
+        <h2>
+            Before vs After
+        </h2>
+
+        <p class="lead">
+            Replace these example values with your actual
+            Lighthouse measurements.
+        </p>
+
+
+        <div class="table-wrapper">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Metric</th>
+                        <th>Before</th>
+                        <th>After</th>
+                        <th>Improvement</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Performance Score</td>
+                        <td>42</td>
+                        <td>91</td>
+                        <td>+49 points</td>
+                    </tr>
+
+                    <tr>
+                        <td>LCP</td>
+                        <td>5.1 s</td>
+                        <td>2.2 s</td>
+                        <td>2.9 s faster</td>
+                    </tr>
+
+                    <tr>
+                        <td>TBT</td>
+                        <td>920 ms</td>
+                        <td>180 ms</td>
+                        <td>740 ms lower</td>
+                    </tr>
+
+                    <tr>
+                        <td>CLS</td>
+                        <td>0.31</td>
+                        <td>0.04</td>
+                        <td>0.27 lower</td>
+                    </tr>
+
+                    <tr>
+                        <td>Page Weight</td>
+                        <td>8.2 MB</td>
+                        <td>2.4 MB</td>
+                        <td>71% smaller</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+
+        <div class="warning-box">
+
+            <strong>Do not submit these example numbers.</strong>
+
+            <p>
+                Run Lighthouse on your actual before and after
+                versions and replace the values above with
+                your real measurements.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="section dark-section">
+
+    <div class="container">
+
+        <h2>
+            What Changed?
+        </h2>
+
+        <div class="cards">
+
+            <div class="card dark-card">
+
+                <h3>
+                    Smaller Assets
+                </h3>
+
+                <p>
+                    Reduced the amount of data required for
+                    the initial viewport.
+                </p>
+
+            </div>
+
+            <div class="card dark-card">
+
+                <h3>
+                    Less JavaScript
+                </h3>
+
+                <p>
+                    Removed unnecessary JavaScript from the
+                    critical rendering path.
+                </p>
+
+            </div>
+
+            <div class="card dark-card">
+
+                <h3>
+                    Stable Layout
+                </h3>
+
+                <p>
+                    Reserved space for visual content to
+                    reduce layout movement.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<footer>
+
+    <div class="container">
+
+        <p>
+            Rebuilt Performance Demo
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

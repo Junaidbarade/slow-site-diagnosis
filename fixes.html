@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Prioritized Fixes</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+
+<header class="navbar">
+
+    <div class="container nav-container">
+
+        <a href="index.html" class="logo">
+            SpeedAudit
+        </a>
+
+        <button class="menu-toggle" id="menuToggle">
+            ☰
+        </button>
+
+        <nav id="navMenu">
+
+            <a href="index.html">Overview</a>
+            <a href="diagnosis.html">Diagnosis</a>
+            <a href="fixes.html">Fixes</a>
+            <a href="demo.html">Demo</a>
+            <a href="summary.html">Summary</a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+<main>
+
+<section class="page-header">
+
+    <div class="container">
+
+        <span class="badge">
+            PART B
+        </span>
+
+        <h1>
+            Prioritized Fix List
+        </h1>
+
+        <p>
+            Fixes ranked by expected performance impact
+            against implementation effort.
+        </p>
+
+    </div>
+
+</section>
+
+
+<section class="section">
+
+    <div class="container">
+
+        <div class="priority-card p0">
+
+            <div class="priority-header">
+
+                <span class="priority">
+                    P0
+                </span>
+
+                <h2>
+                    Optimize the Hero Image
+                </h2>
+
+            </div>
+
+            <p>
+                Compress the image, use modern formats such
+                as WebP/AVIF and serve an appropriately sized
+                mobile image.
+            </p>
+
+            <div class="priority-info">
+
+                <span>
+                    Impact: Very High
+                </span>
+
+                <span>
+                    Cost: Low
+                </span>
+
+                <span>
+                    Metric: LCP
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <div class="priority-card p0">
+
+            <div class="priority-header">
+
+                <span class="priority">
+                    P0
+                </span>
+
+                <h2>
+                    Reduce JavaScript
+                </h2>
+
+            </div>
+
+            <p>
+                Remove unused JavaScript and defer scripts that
+                are not required for initial rendering.
+            </p>
+
+            <div class="priority-info">
+
+                <span>
+                    Impact: High
+                </span>
+
+                <span>
+                    Cost: Medium
+                </span>
+
+                <span>
+                    Metric: TBT / INP
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <div class="priority-card p1">
+
+            <div class="priority-header">
+
+                <span class="priority">
+                    P1
+                </span>
+
+                <h2>
+                    Lazy Load Below-Fold Images
+                </h2>
+
+            </div>
+
+            <p>
+                Images outside the initial viewport should be
+                loaded only when they approach the viewport.
+            </p>
+
+            <div class="priority-info">
+
+                <span>
+                    Impact: High
+                </span>
+
+                <span>
+                    Cost: Low
+                </span>
+
+                <span>
+                    Metric: Loading
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <div class="priority-card p1">
+
+            <div class="priority-header">
+
+                <span class="priority">
+                    P1
+                </span>
+
+                <h2>
+                    Reserve Image Dimensions
+                </h2>
+
+            </div>
+
+            <p>
+                Define width and height so the browser can
+                reserve space before images load.
+            </p>
+
+            <div class="priority-info">
+
+                <span>
+                    Impact: Medium
+                </span>
+
+                <span>
+                    Cost: Low
+                </span>
+
+                <span>
+                    Metric: CLS
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <div class="priority-card p2">
+
+            <div class="priority-header">
+
+                <span class="priority">
+                    P2
+                </span>
+
+                <h2>
+                    Optimize Web Fonts
+                </h2>
+
+            </div>
+
+            <p>
+                Reduce font variants and use efficient font loading.
+            </p>
+
+            <div class="priority-info">
+
+                <span>
+                    Impact: Medium
+                </span>
+
+                <span>
+                    Cost: Medium
+                </span>
+
+                <span>
+                    Metric: FCP
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <h2 class="mt">
+            Fixes I Would Not Prioritize
+        </h2>
+
+        <ul class="not-fix">
+
+            <li>
+                Minor CSS duplication
+            </li>
+
+            <li>
+                Small HTML cleanup
+            </li>
+
+            <li>
+                Pixel-level design adjustments
+            </li>
+
+            <li>
+                Very small requests with negligible impact
+            </li>
+
+        </ul>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<footer>
+
+    <div class="container">
+
+        <p>
+            Prioritized Performance Fixes
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
